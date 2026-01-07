@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title> Interactive Quiz</title>
+    <title>Interactive Quiz</title>
 </head>
 <body>
 
-<h2>Interactive quiz </h2>
+<h2>Interactive Quiz</h2>
 
-<p id="question">What is short form of Web Application Developement? </p>
+<p id="question">What is short form of Web Application Development?</p>
 
 <input type="text" id="answer" placeholder="Enter your answer here">
 <br><br>
 
-<button onclick="checkanswer()">Submit</button>
+<button onclick="checkAnswer()">Submit</button>
 
 <p id="result"></p>
 
@@ -26,12 +26,11 @@
         if (userAnswer === "WAD") {
             resultText.innerHTML = "Correct!";
         } else {
-            resultText.innerHTML = "Incorrect.The corrext answer is WAD";
+            resultText.innerHTML = "Incorrect. The correct answer is WAD";
         }
     }
 </script>
 
-</script>
-
 </body>
 </html>
+
