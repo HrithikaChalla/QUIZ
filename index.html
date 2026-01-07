@@ -7,12 +7,12 @@
 
 <h2>Interactive Quiz</h2>
 
-<p id="question">What is short form of Web Application Development?</p>
+<p>What is short form of Web Application Development?</p>
 
 <input type="text" id="answer" placeholder="Enter your answer here">
 <br><br>
 
-<button onclick="checkAnswer()">Submit</button>
+<button type="button" onclick="checkAnswer()">Submit</button>
 
 <p id="result"></p>
 
@@ -21,9 +21,9 @@
         var userAnswer = document.getElementById("answer").value;
         var resultText = document.getElementById("result");
 
-        userAnswer = userAnswer.trim();
+        userAnswer = userAnswer.trim().toUpperCase();
 
-        if (userAnswer === "WAD") {
+        if (userAnswer == "WAD") {
             resultText.innerHTML = "Correct!";
         } else {
             resultText.innerHTML = "Incorrect. The correct answer is WAD";
